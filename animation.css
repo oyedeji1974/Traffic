@@ -1,0 +1,260 @@
+#image1{
+    position: absolute;
+    top: 10px; ;
+    left: 0px;
+}
+#image2{
+    position: absolute;
+    top: 230px;
+    left: 600px;
+}
+#image3{
+    position: absolute;
+    top: 230px;
+    left: 400px;
+}
+#image4{
+    position: absolute;
+    top: 500px;
+    left: 200px;
+}
+#image5{
+    position: absolute;
+    top: 500px;
+    left: 500px;
+}
+#image6{
+    position: absolute;
+    top: -10px;
+    left: 50px;
+}
+#image7{
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+#image8{
+    position: absolute;
+    top: 470px;
+    left: 50px;
+}
+#image9{
+    position: absolute;
+    top: 180px;
+    left: 100px;
+}
+#image10{
+    position: absolute;
+    top: 180px;
+    left: 1000px;
+}
+#image11{
+    position: absolute;
+    top: 245px;
+    left: 1000px;
+}
+#image12{
+    position: absolute;
+    top: 300px;
+    left: 300px;
+}
+#image13{
+    position: absolute;
+    top: 220px;
+    left: 300px;
+}
+#image14{
+    position: absolute;
+    top: 20px;
+    left: 300px;
+}
+#image15{
+    position: absolute;
+    top: 420px;
+    left: 300px;
+}
+@keyframes lorry{
+    from{
+        transform: translate(1000px, 0px);
+    }
+
+    to{
+        transform: translate(-500px, 0px);
+    }
+}
+#image13{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-duration: 4s;
+    animation-name: lorry;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    -o-animation-iteration-count: infinite;
+animation-fill-mode: both;
+ani
+}
+
+@keyframes sportcar{
+    from{
+        transform: translate(-1000px, 0px);
+    }
+
+    to{
+        transform: translate(2000px, 0px);
+    }
+}
+#image8{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-duration: 2s;
+    animation-name: sportcar;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    -o-animation-iteration-count: infinite;
+animation-fill-mode: both;
+}
+
+@keyframes airplane{
+    from{
+        transform: translate(2000px, 0px);
+    }
+
+    to{
+        transform: translate(-2000px, 0px);
+    }
+}
+#image6{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-duration: 2.5s;
+    animation-name: airplane;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    -o-animation-iteration-count: infinite;
+animation-fill-mode: both;
+}
+
+@keyframes helicopter{
+    from{
+        transform: translate(2000px, 0px);
+    }
+
+    to{
+        transform: translate(-2000px, 0px);
+    }
+}
+#image7{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-duration: 4.5s;
+    animation-name: airplane;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    -o-animation-iteration-count: infinite;
+animation-fill-mode: both;
+}
+@keyframes bus{
+    from{
+        transform: translate(2000px, 0px);
+    }
+
+    to{
+        transform: translate(-2000px, 0px);
+    }
+}
+#image12{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-duration: 7s;
+    animation-name: airplane;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    -o-animation-iteration-count: infinite;
+animation-fill-mode: both;
+}
+@keyframes bike{
+    from{
+        transform: translate(2000px, 0px);
+    }
+
+    to{
+        transform: translate(-2000px, 0px);
+    }
+}
+#image11{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-duration: 7s;
+    animation-name: airplane;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    -o-animation-iteration-count: infinite;
+animation-fill-mode: both;
+}
+@keyframes man{
+    from{
+        transform: translate(2000px, 0px);
+    }
+
+    to{
+        transform: translate(-2000px, 0px);
+    }
+}
+#image9{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-duration: 20s;
+    animation-name: airplane;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    -o-animation-iteration-count: infinite;
+animation-fill-mode: both;
+}
+@keyframes man{
+    from{
+        transform: translate(2000px, 0px);
+    }
+
+    to{
+        transform: translate(-2000px, 0px);
+    }
+}
+#image9{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-duration: 20s;
+    animation-name: airplane;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    -o-animation-iteration-count: infinite;
+animation-fill-mode: both;
+}
+@keyframes woman{
+    from{
+        transform: translate(-1000px, 0px);
+    }
+
+    to{
+        transform: translate(2000px, 0px);
+    }
+}
+#image10{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-duration: 20s;
+    animation-name: sportcar;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    -o-animation-iteration-count: infinite;
+animation-fill-mode: both;
+}
+@keyframes rub{
+    from{
+        transform: translate(-1000px, 0px);
+    }
+
+    to{
+        transform: translate(2000px, 0px);
+    }
+}
+#image15{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-duration: 7s;
+    animation-name: rub;
+    animation-timing-function: linear;
+    animation-delay: 0s;
+    -o-animation-iteration-count: infinite;
+animation-fill-mode: both;
+}
+
